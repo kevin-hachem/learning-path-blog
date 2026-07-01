@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "indexedAt": 1782815573246,
+  "controllers": {
+    "hello": {
+      "filePath": "/Users/mac-web-05/blog/app/javascript/controllers/hello_controller.js",
+      "targets": [],
+      "values": [],
+      "outlets": [],
+      "actions": [],
+      "classes": [],
+      "mtime": 1782813375708.7249
+    }
+  }
+}
